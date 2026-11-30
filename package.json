@@ -23,7 +23,7 @@
     "bareErrors": "fail"
   },
   "devDependencies": {
-    "@mark1russell7/conventions": "^0.57.0",
+    "@mark1russell7/conventions": "^0.58.0",
     "@mark1russell7/ste-lint": "^0.9.0",
     "@vitest/coverage-v8": "^5.0.3"
   },
