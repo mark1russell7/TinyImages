@@ -167,8 +167,8 @@ importers:
   .:
     devDependencies:
       '@mark1russell7/conventions':
-        specifier: ^0.59.0
-        version: 0.59.2
+        specifier: ^0.60.0
+        version: 0.60.0
       '@mark1russell7/ste-lint':
         specifier: ^0.9.0
         version: 0.9.0
@@ -180,7 +180,7 @@ importers:
     dependencies:
       '@mark1russell7/site-pages':
         specifier: ^0.8.0
-        version: 0.8.10
+        version: 0.8.11
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.1.1
@@ -295,8 +295,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.59.2':
-    resolution: {integrity: sha512-bifsEeUIL6bCoVywwT7Nkfu1fd6iX9/F+xMNqPdDh+w32CqJG/hXO40n6yUA+2PjMV5rUpoYw65mDsbtHdJDJw==}
+  '@mark1russell7/conventions@0.60.0':
+    resolution: {integrity: sha512-737tvELBXguXTBb+yhLZ9YNfeH+rEbHgi3qawBbhWC5aeQ4HvN5bDBVzl+Fy28kjwmjH70zMF0OzQ2kh/yBSOA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -317,8 +317,8 @@ packages:
     resolution: {integrity: sha512-jaUqrz8FmsUoR9n0MeRUIk9UTpG5QL+dF/moh+C23fyihb00LgOD42Up//1piIPVZZDiq6lua0sBcSKMwh5IFg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/site-pages@0.8.10':
-    resolution: {integrity: sha512-FWY5x3byJCL6JzvgWNtBfrIl0cYtGL0AszJeZ3FRGu4s9djx34+sHe6kjsdmYZ/6rdJugrUHVNhMoFhISPOKvQ==}
+  '@mark1russell7/site-pages@0.8.11':
+    resolution: {integrity: sha512-luVTPitir51SIA0h/nwtepofwaRH+ZCKUP0GGcHvh1pcTMiHZeB42iYA935iYUp0/hHqdf2Y3q1I/ndBpVzPoQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1088,7 +1088,7 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.59.2':
+  '@mark1russell7/conventions@0.60.0':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
       '@mark1russell7/text': 0.0.28
@@ -1104,7 +1104,7 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.1.16
 
-  '@mark1russell7/site-pages@0.8.10':
+  '@mark1russell7/site-pages@0.8.11':
     dependencies:
       '@mark1russell7/rigor-statistics': 0.2.5
 
