@@ -168,7 +168,7 @@ importers:
     devDependencies:
       '@mark1russell7/conventions':
         specifier: ^0.70.0
-        version: 0.70.0
+        version: 0.70.1
       '@mark1russell7/ste-lint':
         specifier: ^0.12.0
         version: 0.12.0
@@ -295,8 +295,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.70.0':
-    resolution: {integrity: sha512-co2dnnGBi2D+mC1nfUjdBGf72vc7TmdIfnOlCyWWV3nwSoGiTA7CJ7OzCdLNkpHj0MoqUWQepe0kI7IxPo7ZRg==}
+  '@mark1russell7/conventions@0.70.1':
+    resolution: {integrity: sha512-JCVESbn7PTBB8ZLl4Enn/Eyyynh+ojjkRMxb41T0c+6O2PNlRPSnQ2Aq5geW3mA5LkOD8Ti9wjZJ862wAWDThw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1105,7 +1105,7 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.70.0':
+  '@mark1russell7/conventions@0.70.1':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
       '@mark1russell7/text': 0.0.40
