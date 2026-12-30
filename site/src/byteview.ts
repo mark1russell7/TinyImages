@@ -19,8 +19,9 @@ export function drawTiles(container: HTMLElement, bytes: Uint8Array, reading: Re
   for (let offset = 0; offset < shown; offset++) {
     const value = bytes[offset] ?? 0;
     const span = spanAt(reading, offset);
-    const label = `Byte ${offset}, value ${hexOf(value)}. ${span === undefined ? "No label" : `${span.block}, ${span.field}`}.`;
-    tiles.push(h("button", { type: "button", class: `tile kind-${span?.kind ?? "broken"}`, "data-offset": offset, "aria-label": label }, h("b", {}, hexOf(value)), h("i", {}, charOf(value))));
+    // The name starts with the two texts of the tile, so a voice command can use them (WCAG 2.5.3)
+    const label = `${hexOf(value)} ${charOf(value)}, byte ${offset}. ${span === undefined ? "No label" : `${span.block}, ${span.field}`}.`;
+    tiles.push(h("button", { type: "button", class: `tile kind-${span?.kind ?? "broken"}`, "data-offset": offset, "aria-label": label }, h("b", {}, hexOf(value)), " ", h("i", {}, charOf(value))));
   }
   container.replaceChildren(...tiles);
 }
