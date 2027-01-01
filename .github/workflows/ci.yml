@@ -22,7 +22,7 @@ defaults:
 
 jobs:
   ci:
-    uses: mark1russell7/template/.github/workflows/reusable-ci.yml@ca945514a1cbabebc74d5382ae0dcc376ce54aee # main
+    uses: mark1russell7/template/.github/workflows/reusable-ci.yml@c39190558568e998a39f3c38c80bad4f1e1cf086 # main
     secrets:
       CONVENTIONS_PRIVATE_NAMES: ${{ secrets.CONVENTIONS_PRIVATE_NAMES }}
     permissions:
@@ -31,7 +31,7 @@ jobs:
   # The site of .github/site.json: the build, the site check and the probe, with no deploy (CI.md of the
   # template, "The site config"). The Pages workflow deploys the same site from main.
   site:
-    uses: mark1russell7/template/.github/workflows/reusable-pages-check.yml@ca945514a1cbabebc74d5382ae0dcc376ce54aee # main
+    uses: mark1russell7/template/.github/workflows/reusable-pages-check.yml@c39190558568e998a39f3c38c80bad4f1e1cf086 # main
     permissions:
       contents: read
 
